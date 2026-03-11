@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "nameGuest": "Jaba Rudolfovna",
+        "guests": 25,
+        "hall": 2
+    },
+    {
+        "id": 2,
+        "nameGuest": "Vladimir Vladimirovich",
+        "guests": 100,
+        "hall": 1
+    },
+    {
+        "id": 3,
+        "nameGuest": "Dmitry Anatolyevich",
+        "guests": 15,
+        "hall": 3
+    },
+    {
+        "id": 4,
+        "nameGuest": "Sergei Viktorovich",
+        "guests": 5,
+        "hall": 4
+    }
+]
